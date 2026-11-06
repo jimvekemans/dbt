@@ -7,6 +7,7 @@
 #![allow(clippy::should_implement_trait)]
 use std::fmt;
 
+pub mod chunking;
 pub mod ident;
 pub mod literal;
 pub mod statements;
